@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>tęcza</title>
+        <meta charset="utf-8">
+         <link rel="stylesheet" type="text/css" href="style.css">
+    </head>
+    <body>
+
+        <div id="red"></div>
+        <div id="orange"></div>
+        <div id="yellow"></div>
+        <div id="green"></div>
+        <div id="blue"></div>
+        <div id="pink"></div>
+        <div id="violet"></div>
+
+        <button onclick="changeColors()">pokoloruj tęczę</button>
+
+        <script>
+            function changeColors() {
+                let divs = document.getElementsByTagName("div")
+                for ( let i = 0; i < divs.length; i++ ) {
+                    let color = divs[i].id;
+                    divs[i].style.backgroundColor = color;
+                }
+            }
+        </script>
+    </body>
+</html>

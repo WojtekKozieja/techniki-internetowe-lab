@@ -1,0 +1,103 @@
+Body {
+    background-color: rgb(169, 169, 169);
+    margin: 20px;
+    box-shadow: 5px 5px 5px rgb(41, 41, 41);
+}
+
+header {
+    max-width: 100%;
+    height: 250px;
+    background-color: white;
+    padding: 10px;
+}
+
+
+
+h1 {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    background-image: url("img/img1.jpg");
+    color:rgb(127, 210, 153);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-shadow: 2px 2px rgb(34, 163, 53);
+    margin: 0;
+    border-radius: 20px;
+}
+
+section {
+    display: flex;
+    background-color: white;;
+    padding-bottom: 20px;
+}
+
+article {
+    
+    
+    padding: 10px;
+    margin: 10px;
+    
+}
+
+article:nth-of-type(1) {
+    flex: 2 650px;
+}
+
+article:nth-of-type(2) {
+    flex: 1 150px;
+    background-color: rgb(224, 255, 235);
+    border-right: 1px solid darkgreen;
+    border-bottom: 1px solid darkgreen;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px rgb(0, 74, 0);
+}
+
+nav {
+    flex: 1;
+    border-right: 1px solid darkgreen;
+    border-top: 1px solid darkgreen;
+    margin: 10px;
+    margin-left: 15px;
+    border-radius: 10px;
+    padding-top: 20px;
+    padding-right: 50px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+nav a {
+    line-height: 35px;
+    font-size: 20px;
+    color: darkgreen;
+    text-decoration: underline;
+}
+
+#footerdiv {
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+}
+
+footer {
+    background-color: white;
+    text-align: center;
+    border-top: 2px solid darkgreen;
+    padding: 10px;
+    width: 350px;
+}
+
+@media only screen and (max-width: 600px) {
+    section {
+        flex-direction: column;
+    }
+    
+    header {
+        height: 120px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}

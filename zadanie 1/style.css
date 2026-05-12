@@ -1,0 +1,64 @@
+body {
+    background-color:#90c7e3;
+    color: #666;
+    font-family: Helvetica;
+}
+
+header {
+    background-color: #000;
+    color: #fff;
+    background-image: url("img/suns.jpg");
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: cover;
+    line-height: 400%;
+    text-indent: 16px;
+}
+
+nav {
+    background-color: #fff;
+    text-align: center;
+    padding: 50px 10px;
+}
+h1 {
+    font-family: georgia;
+}
+
+h2 {
+    color: #1976d2;
+}
+
+h3 {
+    color: #002171;
+    font-family: georgia;
+}
+
+.resort {
+    color: #1976d2
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    line-height: 75%;
+    font-style: italic;
+}
+
+#contact {
+    line-height: 90%;
+}
+
+#box {
+    width: 80%;
+    max-width: 1500px;
+    margin: auto;
+    background-color: #fff;
+    box-shadow: 3px 3px 3px #666;
+}
+
+main p {
+    text-align: center;
+}

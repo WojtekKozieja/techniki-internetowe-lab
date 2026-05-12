@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Ukryty tekst</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="style2.css">
+    </head>
+    <body>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Architecto, qui 
+            et? Commodi, consectetur nisi obcaecati dignissimos quibusdam in, soluta, 
+            quidem earum id fugiat temporibus ducimus deserunt ab sunt atque delectus?
+        </p>
+        <input type="button" value="Pokaż" onclick="setAt('tekst1', 'przycisk1')" id="przycisk1" ></button>
+        <p id="tekst1" class="tekstUkryty">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus quo animi
+            nam possimus quas assumenda, libero hic? Mollitia voluptas consectetur est 
+            necessitatibus, facere ipsum dolores fugiat cumque, sunt amet eveniet.
+        </p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Tempore eum quos laudantium veniam similique dolorum</p>
+        <input type="button" value="Pokaż" onclick="setAt('tekst2', 'przycisk2')" id="przycisk2">
+        <p id="tekst2" class="tekstUkryty">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus quo animi
+            nam possimus quas assumenda, libero hic? Mollitia voluptas consectetur est 
+            necessitatibus, facere ipsum dolores fugiat cumque, sunt amet eveniet.
+        </p>
+        <script>
+            
+            function setAt(idtekst, idbutton) {
+                przycisk = document.getElementById(idbutton);
+                tekst = document.getElementById(idtekst);
+                if (tekst.getAttribute("class") === "tekstUkryty") {
+                    tekst.removeAttribute("class", "tekstUkryty");
+                    tekst.setAttribute("class", "tekstJawny");
+                    przycisk.setAttribute("value", "Ukryj");
+                }
+                else {
+                    tekst.removeAttribute("class", "tekstJawny");
+                    tekst.setAttribute("class", "tekstUkryty");
+                    przycisk.setAttribute("value", "Pokaż");
+
+                }
+            }
+        </script>
+
+    </body>
+</html>

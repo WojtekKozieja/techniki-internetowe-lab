@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>operacje na atrybutach</title>
+        <meta charset="utf-8">
+         <link rel="stylesheet" type="text/css" href="style2.css">
+    </head>
+    <body>
+        <h2>operacje na atrybutacch</h2>
+        <div id="white"></div>
+        <button onclick="setAt()">ustaw atrybut</button>
+        <button onclick="setId()">zmień id</button>
+        <button onclick="remClass()">wyczyść</button>
+
+        <script>
+            function setAt() {
+                div = document.getElementById("white");
+                div.setAttribute("class", "green");
+                div.setAttribute("style", "border-radius: 50%;")
+            }
+
+            function setId() {
+                div = document.getElementById("white");
+                div.setAttribute("id", "orange");   
+            }
+
+            function remClass() {
+                div = document.getElementById("white") || document.getElementById("orange");
+                div.removeAttribute("style", "border-radius: 50%;");
+                div.removeAttribute("class", "green");
+                div.setAttribute("id", "white");
+            }
+        </script>
+    </body>
+</html>

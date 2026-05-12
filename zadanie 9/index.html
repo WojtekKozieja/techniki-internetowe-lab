@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Pozycjonowanie</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Galeria</h1>
+        <div id="galeria">
+            <img src="img/img1.jpg" alt="">
+        </div>
+        <script>
+            let images = [
+                "img/img1.jpg",
+                "img/img2.jpg",
+                "img/img3.png",
+                "img/img4.jpg"
+            ];
+            let idx = 1;
+            setInterval(changePicture, 4000);
+            function changePicture() {
+                if (idx == 4) {
+                    idx = 0
+                }
+                galeria = document.querySelector("#galeria img");
+                galeria.src = images[idx];
+                idx++;
+            }
+        </script>
+
+    </body>
+</html>

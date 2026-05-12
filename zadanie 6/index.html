@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Formularz</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="box">
+            <form action="">
+                <div>
+                    <h5 class="tytul">Kontrolki wielokrotnego wyboru</h5>
+                    <label>Zaznacz dowolną ilosc kratek<label>
+                        <input type="checkbox"> opcja 1 <br>
+                        <input type="checkbox"> opcja 2 <br>
+                        <input type="checkbox"> opcja 3 <br>
+                    <label>Zaznacz dowolna ilosc opcji z listy</label>
+                    <select name="opcje" size="3" multiple>
+                        <option value="brak">Brak</option>
+                        <option value="opcja 1">Opcja 1</option>
+                        <option value="opcja 2">Opcja 2</option>
+                    </select>
+                </div>
+
+                <div>
+                    <h5>Kontrolki jednokrotnego wyboru</h5>
+                    <label>Wybierz tylko jedną opcje<label>
+                        <input type="radio" name="opcje" value="opcja 1" checked="checked"> opcja 1 <br>
+                        <input type="radio" name="opcje" value="opcja 2"> opcja 2 <br>
+                        <input type="radio" name="opcje" value="opcja 3"> opcja 3
+                    <label>Zaznacz jedną opcję z listy</label>
+
+                    <select name="option" id="opcjerozwijane">
+                        <option value="option1">opcja 1</option>
+                        <option value="option2">opcja 2</option>
+                        <option value="option3">opcja 3</option>
+                        <option value="option4">opcja 4</option>
+                    </select>
+                </div>
+
+                <div>
+                    <h5>Pole tekstowe</h5>
+                    <label>Napisz opinie<label>
+                    <textarea name="opinion" placeholder="Napisz Opinie" rows="5" cols="50"></textarea>
+                </div>
+                
+                <button type="submit">zatwierdź</button>
+            </form>
+        </div>
+    </body>
+</html>

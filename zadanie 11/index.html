@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <title>Galeria</title>
+        <link rel="stylesheet" href="style.css">
+    
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+      
+    </head>
+    
+    <body>
+        
+        <div class="zdjecia">
+            <img src="sml/i1.jpg" alt="">
+            <img src="sml/i2.jpg" alt="">
+            <img src="sml/i3.jpg" alt="">
+            <img src="sml/i4.jpg" alt="">
+            <img src="sml/i5.jpg" alt="">
+            <img src="sml/i6.jpg" alt="">
+        </div>
+        
+        <div id="gallery">
+            <img src="bg/i1.jpg" alt="">
+        </div>
+        
+        <script>
+            $(document).ready(function() {
+                $('.zdjecia img').click(function() {
+                    // pobieramy ścieżkę miniatury
+                    let smallSrc = $(this).attr('src');
+                    
+                    // zamiana katalogu sml → bg
+                    let bigSrc = smallSrc.replace('sml', 'bg');
+                    
+                    // wstawienie dużego obrazka do diva
+                    $('#gallery').html('<img src="' + bigSrc + '">');
+                });
+            });
+            
+        </script>
+    </body>
+    
+</html>
+

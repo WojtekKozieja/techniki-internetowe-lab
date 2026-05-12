@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Rok przestepny</title>
+    </head>
+    <body>
+        <h1>Czy ten rok jest przestepny</h1>
+        <h3>Informacja</h3>
+        <p>rok jest przestepny, kiedy <br>1) jest podzielny przez 4 i nie jest podzielny przez 100 <br>2) lub jest podzielny przez 400</p>
+        <script>
+            let year = prompt("Wpisz rok do sprawdzenia");
+            if( (year%4==0 & year%100!=0) | year%400==0 ){
+                document.write(`Rok ${year} jest przestepny`);
+            }
+            else{
+                document.write(`Rok ${year} nie jest przestepny`);
+            }
+        </script>
+    
+    
+    </body>
+</html>

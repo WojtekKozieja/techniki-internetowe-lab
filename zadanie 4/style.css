@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: arial, sans-serif; 
+    font-size: 100%; 
+    margin: 3em; 
+    background-color: #666; 
+    color: #fff; 
+
+}
+
+ul { 
+ list-style-type: none;
+ padding: 3em; 
+} 
+
+img {
+    width: 250px;
+}
+
+ul li {
+    transition: all 3s ease;
+    margin: 1em;
+    float: left;
+}
+
+/*mops*/
+ul li div{
+    transition: all 1s ease;
+    display: block;
+    position: absolute;
+    transform: rotate(23deg);
+    top: 310px;
+    left: 50px;
+}
+
+ul li:nth-child(n) div:hover {
+
+    transform: scale(1.5) rotate(0deg);
+    position: absolute;
+    z-index:1;
+    display: block;
+}
+/* drzewo */
+ul li:nth-child(1) div {
+    transform: rotate(-12deg);
+    position: absolute;
+    top:178px;
+    left: 160px;
+    
+}
+/* pole */
+ul li:nth-child(2) div {
+    transform: rotate(10deg);
+    position: absolute;
+    top: 180px;
+    left: 380px;
+}
+/* tygrys */
+ul li:nth-child(3) div {
+    transform: rotate(-20deg);
+    position: absolute;
+    top:320px;
+    left:230px;
+}
+/*pies*/
+ul li:nth-child(5) div {
+    transform: rotate(17deg);
+    position: absolute;
+    top: 320px;
+    left:430px; 
+}
+
+h2 {
+    position: absolute;
+    right: 0%;
+    bottom: 10px;
+    background-color: #fff;
+    color: black;
+    text-align: right;
+    size: 10px;
+    padding: 3px;
+    font-size: 15px;
+    width: 25%;
+}

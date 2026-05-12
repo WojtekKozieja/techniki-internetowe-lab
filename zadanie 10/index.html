@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Pozycjonowanie</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body> 
+        <div id="box">
+            <h1>Lista rzeczy do zrobienia</h1>
+            <ul id="list">
+            </ul>
+
+            <div id="wypelnianie">
+                <input id="input1" type="text" placeholder="dodaj listy">
+                <button id="button1" type="button">Dodaj</button>
+            </div>
+            
+        </div>
+        
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script>
+            
+            $(document).ready(function() {
+                $('#button1').on('click', function(){
+                    let wartosc = $('#input1').val();
+                   $('#list').append('<li class="pozycja">' + wartosc + '</li>');
+                   $('#input1').val('');
+                });
+            });
+            $(document).on('click', '.pozycja', function(){
+                $(this).remove();
+            });
+            
+        </script>
+    </body>
+
+</html>

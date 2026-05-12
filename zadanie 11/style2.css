@@ -1,0 +1,20 @@
+/* General reset */
+ul { list-style: none; padding: 0; margin: 0; }
+a { text-decoration: none; color: #333; font-weight: bold; display: block; padding: 15px 25px; }
+
+/* Main layout */
+.main-menu { display: flex; background: #ddd; gap: 5px; }
+.main-menu > li { background: #ccc; position: relative; }
+
+/* Submenu styling */
+.submenu {
+  display: none; /* Hidden by default */
+  position: absolute;
+  left: 0;
+  width: 100%;
+  background: #bbb;
+}
+.submenu li { border-top: 1px solid #fff; }
+
+/* Visual feedback for the trigger */
+.trigger:hover { color: red; }

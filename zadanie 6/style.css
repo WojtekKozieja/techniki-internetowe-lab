@@ -1,0 +1,59 @@
+body {
+    background-color: white;
+    align-items: center;
+    padding: 20px;
+}
+#box {
+    max-width: 600px;
+    border: none;
+}
+div {
+    background-color: white;
+    border: 1px solid gray;
+    max-width: cover;
+    margin: 0px auto;
+    margin-bottom: 17px;
+    padding: 20px;
+    position: relative;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin:12px 0;
+}
+
+h5{
+    position: absolute;
+    background-color: white;
+
+    top: -39px;
+    padding: 8px;
+}
+
+input {
+    margin: 5px 8px;
+    
+}
+
+select {
+    scrollbar-width: none;
+    width: 90px;
+    height: 70px;
+    margin: 0px;
+}
+option {
+    margin: 4px;
+}
+
+#opcjerozwijane {
+    height:auto;
+    background-color: rgb(165, 165, 165);
+    border-radius: 4px;
+}
+
+textarea {
+    margin-top: 10px;
+    border-radius: 4px;
+    padding: 7px;
+}
